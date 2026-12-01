@@ -8,7 +8,7 @@
 | **Student** | Jose Luis P. Pascual |
 | **Section** | TX33 |
 | **Professor** | Mar Eli Sagsagat |
-| **Live demo** | https://your-tfa8-subdomain.infinityfreeapp.com |
+| **Live demo** | jolo-pos-tfa8.infinityfreeapp.com |
 | **Repository** | https://github.com/jppascual-ux/IT0049-TFA8-Laravel-POS |
 | **Demo login** | `admin@pos.test` / `password123` (every sample account uses `password123`) |
 
