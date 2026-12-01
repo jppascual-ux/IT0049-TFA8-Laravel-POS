@@ -1,0 +1,20 @@
+# ---------------------------------------------------------------------------
+# InfinityFree / shared hosting: the whole project sits in htdocs/, but only
+# the public/ folder should be reachable from the web. Every request is
+# routed into public/, where Laravel's own .htaccess takes over.
+# (Ignored by "php artisan serve" on your own computer.)
+# ---------------------------------------------------------------------------
+
+# Never serve private files, even by accident.
+<FilesMatch "^(\.env.*|composer\.(json|lock)|package(-lock)?\.json|artisan|phpunit\.xml|vite\.config\.js|.*\.sql)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+</FilesMatch>
+
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
